@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AgroTrace</string>
+    <string name="app_tagline">Trazabilidad Agrícola</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="register_title">Crear Cuenta</string>
+    <string name="dashboard_title">Mis Lotes</string>
+    <string name="create_lot_title">Nuevo Lote</string>
+    <string name="scan_title">Escanear Producto</string>
+    <string name="trace_title">Trazabilidad</string>
+</resources>

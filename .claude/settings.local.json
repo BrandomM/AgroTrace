@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-backend/app/core\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-backend/app/models\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-backend/app/schemas\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-backend/app/services\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-backend/app/routers\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-android/app/src/main/java/com/agrotrace/app/data/api\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-android/app/src/main/java/com/agrotrace/app/data/models\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-android/app/src/main/java/com/agrotrace/app/data/repository\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-android/app/src/main/java/com/agrotrace/app/ui/auth\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\bmosquera\\\\OneDrive - INGEURBE\\\\Documentos\\\\AgroTrace/agrotrace-android/app/src/main/java/com/agrotrace/app/ui/producer\")"
+    ]
+  }
+}
