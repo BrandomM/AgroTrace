@@ -1,0 +1,92 @@
+# ─── Python / FastAPI ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# pyenv
+.python-version
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Base de datos SQLite generada localmente
+*.db
+*.sqlite
+*.sqlite3
+
+# QR codes generados en tiempo de ejecución
+agrotrace-backend/qr_codes/
+
+# Distribuciones / empaquetado
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+site/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# mypy / ruff / black
+.mypy_cache/
+.ruff_cache/
+
+# ─── Android / Gradle ─────────────────────────────────────────────────────────
+# Archivos de build generados
+agrotrace-android/.gradle/
+agrotrace-android/app/build/
+agrotrace-android/build/
+
+# Propiedades locales (rutas del SDK en cada máquina)
+agrotrace-android/local.properties
+
+# Keystore de firma (nunca subir credenciales)
+*.jks
+*.keystore
+
+# ─── Android Studio / IntelliJ IDEA ───────────────────────────────────────────
+# Se conserva .idea/ con configuración compartida del proyecto,
+# excepto los archivos puramente locales:
+agrotrace-android/.idea/workspace.xml
+agrotrace-android/.idea/tasks.xml
+agrotrace-android/.idea/usage.statistics.xml
+agrotrace-android/.idea/shelf/
+agrotrace-android/.idea/caches/
+agrotrace-android/.idea/navEditor.xml
+agrotrace-android/.idea/assetWizardSettings.xml
+agrotrace-android/.idea/deploymentTargetSelector.xml
+
+# ─── SO / Editores ────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#

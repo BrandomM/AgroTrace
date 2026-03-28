@@ -5,6 +5,7 @@ import android.os.Bundle
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.agrotrace.app.BuildConfig
 import com.bumptech.glide.Glide
 import com.agrotrace.app.databinding.ActivityLotDetailBinding
 import com.agrotrace.app.utils.Resource
@@ -72,11 +73,11 @@ class LotDetailActivity : AppCompatActivity() {
                     binding.tvSowingDate.text = lot.sowingDate?.toReadableDate() ?: "No registrada"
                     binding.tvHarvestDate.text = lot.harvestDate?.toReadableDate() ?: "No registrada"
 
-                    // Mostrar código QR
-                    lot.qrCodeUrl?.let { url ->
-                        Glide.with(this).load(url).into(binding.ivQrCode)
-                        binding.ivQrCode.visible()
-                    }
+                    // Mostrar código QR — construir URL desde BASE_URL local
+                    // para evitar que la URL del servidor (localhost) no sea alcanzable
+                    val qrUrl = BuildConfig.BASE_URL.trimEnd('/') + "/qr_codes/${lot.lotId}.png"
+                    Glide.with(this).load(qrUrl).into(binding.ivQrCode)
+                    binding.ivQrCode.visible()
 
                     // Mostrar eventos de trazabilidad
                     eventAdapter.submitList(lot.events ?: emptyList())

@@ -88,10 +88,12 @@ AgroTrace permite:
 
 ### Android
 - Android Studio Hedgehog (2023.1.1) o superior
-- JDK 17
+- JDK 17 estándar (Eclipse Temurin, Amazon Corretto u OpenJDK) — **no usar el JBR incluido en Android Studio**; el JBR carece de los `jmod` completos que necesita AGP para el paso `JdkImageTransform` y provoca un error de `jlink` en el build
 - Android SDK 34
 - Dispositivo o emulador con Android 8.0+ (API 26+)
 - Conexión a la misma red que el servidor backend
+
+> **Configurar el JDK en Android Studio:** File → Settings → Build, Execution, Deployment → Build Tools → Gradle → Gradle JDK → seleccionar o descargar un JDK 17 estándar.
 
 ---
 

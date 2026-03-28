@@ -16,7 +16,7 @@ android {
         versionName "1.0.0"
 
         // URL base del backend — cambiar por IP real en desarrollo (ej: "http://192.168.1.X:8000/")
-        buildConfigField "String", "BASE_URL", "\"http://10.0.2.2:8000/\""
+        buildConfigField "String", "BASE_URL", "\"http://192.168.0.18:8000/\""
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }

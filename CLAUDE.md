@@ -191,6 +191,7 @@ Se eliminan primero query params y fragmentos del URL, y luego se valida que el 
 - **Sin Hilt/Dagger** — `ViewModelFactory` manual para mantenerlo simple
 - **Sin Room** — no hay persistencia local de lotes, todo viene del backend
 - **QR generado antes del commit** — en `lot_service.create_lot()`, el archivo PNG se genera _antes_ de `db.add()` para garantizar atomicidad: si el QR falla, el lote no persiste
+- **URL del QR construida en el cliente Android** — `LotDetailActivity` construye la URL de la imagen QR usando `BuildConfig.BASE_URL` (configurado en `build.gradle`) en lugar de la `qr_code_url` que devuelve el servidor; esto evita que `BASE_URL=http://localhost:8000` en el `.env` haga que la imagen sea inaccesible desde el dispositivo
 - **QR generado en el backend** — el path se guarda en `lots.qr_code_path`, la URL pública se construye en `qr_service.get_qr_url()`
 - **Endpoint consumidor es público** — `/api/consumer/trace/{lot_id}` no requiere JWT por diseño
 - **CORS con `allow_credentials=False`** — el JWT viaja en el header `Authorization: Bearer`, no en cookies, por lo que `allow_credentials=False` es correcto y no afecta el funcionamiento
